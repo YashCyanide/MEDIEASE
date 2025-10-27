@@ -139,7 +139,34 @@ and personalized medication reminders, our platform aims to revolutionize health
 
 
 <!-- GETTING STARTED -->
+## Getting Started
 
+To set up and run MediEase locally, please refer to our comprehensive setup guide:
+
+📖 **[Setup Guide](SETUP.md)** - Complete installation and configuration instructions
+
+### Quick Start
+
+```bash
+# Clone the repository
+git clone https://github.com/YashCyanide/MEDIEASE.git
+cd MEDIEASE
+
+# Run automated setup (Linux/macOS)
+chmod +x setup.sh
+./setup.sh
+
+# Or follow manual setup in SETUP.md
+```
+
+### Prerequisites
+
+- Node.js v18+
+- Python 3.8+
+- MongoDB v6+
+- Tesseract OCR
+
+For detailed setup instructions, external API configuration, and troubleshooting, see [SETUP.md](SETUP.md).
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
